@@ -15,9 +15,10 @@ const preahvihear = Preahvihear({
 });
 
 export const metadata = {
-  title: "Portfolio - AB Siddique | Web developer | Freelancer | redrosesid",
+  title:
+    "Portfolio - AB Siddique | Web developer | Freelancer | redrose sid | Absiddique Dev",
   description:
-    "AB Siddique is a website and app developer , doing freelance and provide service world wide",
+    "A.B Siddique is a Software developer , doing freelance and provide service world wide, work with multiple start-ups in India",
 };
 
 export default function RootLayout({ children }) {

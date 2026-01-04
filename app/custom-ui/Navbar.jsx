@@ -21,10 +21,6 @@ const Navbar = () => {
       title: "Team",
       link: "/#team",
     },
-    {
-      title: "Text to Image",
-      link: "/text-to-image",
-    },
   ];
   const [show, setShow] = useState(false);
 

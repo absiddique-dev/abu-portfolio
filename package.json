@@ -1,5 +1,5 @@
 {
-  "name": "dileioise",
+  "name": "absiddique-dev",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,7 +9,6 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@huggingface/inference": "^3.1.2",
     "@nextui-org/button": "^2.0.34",
     "@nextui-org/link": "^2.0.32",
     "@nextui-org/react": "^2.4.6",
