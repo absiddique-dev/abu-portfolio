@@ -8,12 +8,44 @@ import React from "react";
 const WorkExperience = () => {
   const works = [
     {
-      title: "Text To Image",
-      type: "AI/ML Application",
-      link: "/text-to-image",
-      logo: "",
+      title: "National Skill Academie",
+      type: "Website",
+      link: "https://www.nationalskillacademie.org/",
+      logo: "/assests/logos/nsa.png",
       context:
-        "I develop a text to image generator using hugging face api in my portfolio, you can exploye it by simply clicking on the link.",
+        "I developed and deployed the National Skill Academie website, a skill-based learning platform offering practical courses and career-oriented programs. The website is optimized for performance, search visibility, and scalability. Fully built and uploaded by me, absiddique-dev.",
+    },
+    {
+      title: "Intern Lakshya",
+      type: "Website",
+      link: "https://www.internlakshya.in/",
+      logo: "/assests/logos/intern.png",
+      context:
+        "I built and deployed the Intern Lakshya platform to connect students with internships, real-world project exposure, and employers. The platform strengthens career readiness through structured listings and resources. Fully developed and uploaded by me, absiddique-dev.",
+    },
+    {
+      title: "NextGen Enterprise",
+      type: "Website",
+      link: "https://nexgenenterprise.in/",
+      logo: "/assests/logos/nexgen.png",
+      context:
+        "I developed NextGen Enterprise, a complete enterprise web application with an admin panel for staff management, invoicing, and billing workflows. The system is secure, scalable, and performance-optimized. Built and deployed by me, absiddique-dev.",
+    },
+    {
+      title: "Arshad & Associates",
+      type: "Website",
+      link: "https://www.arshadandassociates.com",
+      logo: "/assests/logos/arshad.png",
+      context:
+        "I developed a professional website for Arshad & Associates featuring secure client portals, financial tools, and resource libraries to improve client engagement and service delivery. Fully developed and uploaded by me, absiddique-dev.",
+    },
+    {
+      title: "Power Struct",
+      type: "Website",
+      link: "https://powerstruct.in/",
+      logo: "/assests/logos/powerstruct.png",
+      context:
+        "I designed and developed the Power Struct corporate website with a responsive, SEO-friendly layout that enhances brand visibility and delivers consistent performance across devices. Built and deployed by me, absiddique-dev.",
     },
     {
       title: "Bhaijaan Travel Agency",
@@ -21,7 +53,7 @@ const WorkExperience = () => {
       link: "https://www.bhaijaantravelagency.com/",
       logo: "/assests/logos/bta.jpeg",
       context:
-        "I developed a complete travel agency website with admin panel, where the travel agency can upload all the details like packages, contacts, galleries etc from admin panel direcly",
+        "I built and deployed the Bhaijaan Travel Agency website with a dynamic admin panel allowing real-time management of travel packages, galleries, and contact information. Developed by me, absiddique-dev.",
     },
     {
       title: "Academie App",
@@ -29,7 +61,7 @@ const WorkExperience = () => {
       link: "",
       logo: "/assests/logos/academia.png",
       context:
-        "I created a complete Academie App Application , In this project I used react js, node js, next js, tailwind, mysqli and many more technologies.",
+        "I developed the Academie native application using React, Node.js, Next.js, Tailwind CSS, and MySQL to support scalable educational management workflows. Fully developed and uploaded by me, absiddique-dev.",
     },
     {
       title: "Recharge Up",
@@ -37,7 +69,7 @@ const WorkExperience = () => {
       link: "https://play.google.com/store/apps/details?id=imdos.rechup&hl=en_IN",
       logo: "/assests/logos/recharge-up.png",
       context:
-        "I am the developer of recharge up application. I build this application using varius tech stack , from core react native to complete application.",
+        "I am the developer of the Recharge Up mobile application, built using React Native with a custom backend for recharge services, commission tracking, and user management. Deployed on the Google Play Store by me, absiddique-dev.",
     },
     {
       title: "School Academie",
@@ -45,7 +77,7 @@ const WorkExperience = () => {
       link: "",
       logo: "/assests/logos/school-academia-logo.jpeg",
       context:
-        "I developed School Academie,  a complete school Management System. In this project i use html, css, javascript, node js, next js, react, mysqli and many more technologies.",
+        "I developed School Academie, a complete school management system covering student records, staff management, academics, and reporting with scalable architecture. Fully developed and deployed by me, absiddique-dev.",
     },
     {
       title: "Graduate Farmer",
@@ -53,7 +85,7 @@ const WorkExperience = () => {
       link: "https://graduatefarmers.com/",
       logo: "https://graduatefarmers.com/assets/logo/logo.png",
       context:
-        "Developed a comprehensive website for Graduate Farmer , featuring smooth e commerce website with dynamic admin panel, Where admin can direcly upload all the data and it will be reflect with second in the frontend website. I got this client through reference from my previous cliect",
+        "I developed the Graduate Farmer e-commerce website with a dynamic admin panel enabling real-time product and content updates. The platform is SEO-optimized and performance-driven. Built and deployed by me, absiddique-dev.",
     },
     {
       title: "SA Accounting",
@@ -61,7 +93,7 @@ const WorkExperience = () => {
       link: "https://www.easeurtax.com/",
       logo: "/assests/logos/sa-accounting.png",
       context:
-        "Developed a brand new website for SA Accounting, featuring secure client portals, tax calculators, and resource libraries, streamlining financial services and improving client engagement.",
+        "I developed the SA Accounting website featuring secure client access, tax-related tools, and resource libraries to enhance service delivery and client engagement. Fully developed and uploaded by me, absiddique-dev.",
     },
     {
       title: "Ribub",
@@ -69,7 +101,7 @@ const WorkExperience = () => {
       link: "",
       logo: "/assests/logos/ribub-logo.png",
       context:
-        "Developed a comprehensive online education platform featuring interactive courses, live tutoring, and personalized learning paths to revolutionize digital education and enhance student engagement.",
+        "I developed Ribub, an online education platform offering interactive courses, live tutoring, and personalized learning paths with scalable and performance-optimized architecture. Fully built by me, absiddique-dev.",
     },
     {
       title: "Career Study Admin",
@@ -77,7 +109,7 @@ const WorkExperience = () => {
       link: "https://panel.careerstudy.in/admin",
       logo: "https://www.careerstudy.in/assets/logo/black-logo.png",
       context:
-        "Developed a comprehensive online education platform featuring interactive courses, live tutoring, and personalized learning paths to revolutionize digital education and enhance student engagement.",
+        "I built the Career Study admin dashboard to manage courses, users, and analytics with secure role-based access and optimized workflows. Developed and deployed by me, absiddique-dev.",
     },
     {
       title: "Career Study Web",
@@ -85,15 +117,15 @@ const WorkExperience = () => {
       link: "https://careerstudy.in",
       logo: "https://www.careerstudy.in/assets/logo/black-logo.png",
       context:
-        "Developed a comprehensive online education platform featuring interactive courses, live tutoring, and personalized learning paths to revolutionize digital education and enhance student engagement.",
+        "I developed the Career Study public website with responsive design and SEO-optimized content, seamlessly integrated with the admin system. Built and deployed by me, absiddique-dev.",
     },
     {
       title: "Optimus Tea",
       type: "Website",
-      link: "optimustea.com",
+      link: "https://optimustea.com",
       logo: "https://optimustea.com/assets/logo/Source/Optimus_tea_Logo-01.png",
       context:
-        "Created a high-performing e-commerce site for Optimus Tea, integrating secure payment gateways, inventory management, and a user-friendly interface, resulting in significant growth in online sales and customer satisfaction.",
+        "I developed the Optimus Tea e-commerce website with secure payment integration, inventory management, and optimized checkout flows to drive online sales growth. Fully deployed by me, absiddique-dev.",
     },
     {
       title: "Assam Job Portal",
@@ -101,25 +133,18 @@ const WorkExperience = () => {
       link: "https://assamjobportal.com",
       logo: "",
       context:
-        "Built a dynamic job update website for Assam, featuring real-time job listings, application tracking, and employer-candidate matching, effectively bridging the gap between local businesses and job seekers.",
+        "I developed the Assam Job Portal featuring real-time job listings, application tracking, and employer-candidate matching to connect recruiters and job seekers effectively. Built and deployed by me, absiddique-dev.",
     },
     {
       title: "Assam Tet",
       type: "Website",
       link: "https://assamtet.com",
-      logo: "https://assamtet.com/assets/photos/assamtet-transparent.png",
+      logo: "/assests/logos/assam-tet.png",
       context:
-        "Designed and implemented an advanced e-learning platform for Assam Teacher Eligibility Test preparation, offering mock tests, video lessons, and performance analytics to enhance candidates' exam readiness.",
-    },
-    {
-      title: "Elavate Tax Solution",
-      type: "Website",
-      link: "https://elavatetaxsolution.in",
-      logo: "",
-      context:
-        "Developed a comprehensive website for Elavate Tax Solution, featuring secure client portals, tax calculators, and resource libraries, streamlining financial services and improving client engagement.",
+        "I built and deployed the Assam Tet e-learning platform offering mock tests, video lessons, and performance analytics for Teacher Eligibility Test preparation. Fully developed by me, absiddique-dev.",
     },
   ];
+
   return (
     <div
       className="w-full flex flex-col justify-center relative py-11"
